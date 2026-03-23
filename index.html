@@ -23,8 +23,6 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <!-- Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   </head>
   <body>
     <!-- Top Bar -->
@@ -166,120 +164,124 @@
       </section>
 
     <div class="container">
-      <!-- 1. MSP market intelligence at scale -->
+      <!-- 1. MSP market intelligence at scale (content-based, no graphs) -->
       <section
-        class="section-intelligence"
+        class="intelligence-content-section"
         aria-labelledby="intelligence-heading"
       >
-        <h2 id="intelligence-heading" class="section-title">
+        <h2 id="intelligence-heading" class="intelligence-title">
           MSP market intelligence at scale
         </h2>
-        <p class="section-sub">
+        <p class="intelligence-sub">
           Track 10 years of evolution, specialization, and regional shifts — all
-          drawn from our proprietary dataset.
+          drawn from our proprietary dataset. No complex charts — just clear, actionable insights.
         </p>
-        <div class="insight-cards">
-          <div class="card">
-            <h3 class="card-heading">
-              <i class="fas fa-chart-line card-icon"></i> MSP count
-            </h3>
-            <div class="chart-container">
-              <canvas id="growthChart"></canvas>
-            </div>
-            <a href="#" class="report-link"
-              >Download historic trend <i class="fas fa-arrow-right"></i
-            ></a>
+        <div class="intelligence-grid">
+          <div class="intelligence-card">
+            <span class="intelligence-icon"><i class="fas fa-chart-line"></i></span>
+            <h3 class="intelligence-card-title">MSP growth over time</h3>
+            <p class="intelligence-card-desc">Our database has tracked MSP growth since 2015. From 80k+ companies in 2015 to <strong>162k+ today</strong> — steady, verified expansion across all regions.</p>
+            <ul class="intelligence-stats">
+              <li><span class="stat-num">2015</span> 80k+ MSPs</li>
+              <li><span class="stat-num">2021</span> 135k+ MSPs</li>
+              <li><span class="stat-num">2025</span> 162k+ MSPs</li>
+            </ul>
+            <a href="#" class="intelligence-link">Download historic trend <i class="fas fa-arrow-right"></i></a>
           </div>
-          <div class="card">
-            <h3 class="card-heading">
-              <i class="fas fa-chart-pie card-icon"></i> Regional split
-            </h3>
-            <div class="chart-container">
-              <canvas id="regionChart"></canvas>
-            </div>
-            <a href="#" class="report-link"
-              >Regional deep dive <i class="fas fa-arrow-right"></i
-            ></a>
+          <div class="intelligence-card">
+            <span class="intelligence-icon"><i class="fas fa-globe"></i></span>
+            <h3 class="intelligence-card-title">Regional coverage</h3>
+            <p class="intelligence-card-desc">Get MSP data where you need it. Our verified database spans four major regions with consistent decision-maker contact quality.</p>
+            <ul class="intelligence-regions">
+              <li><span class="region-pct">45%</span> North America</li>
+              <li><span class="region-pct">30%</span> Europe</li>
+              <li><span class="region-pct">20%</span> APAC</li>
+              <li><span class="region-pct">5%</span> Rest of World</li>
+            </ul>
+            <a href="#" class="intelligence-link">Regional deep dive <i class="fas fa-arrow-right"></i></a>
           </div>
-          <div class="card">
-            <h3 class="card-heading">
-              <i class="fas fa-chart-bar card-icon"></i> Top IT services
-            </h3>
-            <div class="chart-container">
-              <canvas id="serviceChart"></canvas>
-            </div>
-            <a href="#" class="report-link"
-              >Specialization trends <i class="fas fa-arrow-right"></i
-            ></a>
+          <div class="intelligence-card">
+            <span class="intelligence-icon"><i class="fas fa-server"></i></span>
+            <h3 class="intelligence-card-title">Top IT specializations</h3>
+            <p class="intelligence-card-desc">Find MSPs by the services they offer. Cloud and Security lead — filter by specialization to target the right partners.</p>
+            <ul class="intelligence-services">
+              <li><i class="fas fa-cloud"></i> Cloud — 65% of MSPs</li>
+              <li><i class="fas fa-shield-alt"></i> Security — 58% of MSPs</li>
+              <li><i class="fas fa-headset"></i> Help Desk — 42% of MSPs</li>
+              <li><i class="fas fa-network-wired"></i> Networking — 39% of MSPs</li>
+            </ul>
+            <a href="#" class="intelligence-link">Specialization trends <i class="fas fa-arrow-right"></i></a>
           </div>
         </div>
       </section>
 
       <!-- 4. How InfoMSP delivers value -->
-      <section class="section-value" aria-labelledby="value-heading">
-        <div class="value-header">
-          <h2 id="value-heading">How InfoMSP delivers value</h2>
-          <p>What makes our MSP database indispensable for your business</p>
-        </div>
-        <div class="value-grid">
-          <div class="value-card">
-            <span class="value-icon"><i class="fas fa-filter"></i></span>
-            <h3>Hyper‑granular filters</h3>
-            <p>
-              Filter by 20+ IT services, 30+ vendors, company size, revenue &
-              certifications.
-            </p>
+        <section class="section-value" aria-labelledby="value-heading">
+          <div class="value-header">
+            <h2 id="value-heading">How InfoMSP delivers value</h2>
+            <p>What makes our MSP database indispensable for your business</p>
           </div>
-          <div class="value-card">
-            <span class="value-icon"><i class="fas fa-phone-alt"></i></span>
-            <h3>Direct contact data</h3>
-            <p>
-              2M+ verified emails & direct dials for CIOs, IT directors &
-              channel chiefs.
-            </p>
+          <div class="value-grid">
+            <div class="value-card">
+              <span class="value-icon"><i class="fas fa-filter"></i></span>
+              <h3>Hyper‑granular filters</h3>
+              <p>
+                Filter by 20+ IT services, 30+ vendors, company size, revenue &
+                certifications.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon"><i class="fas fa-phone-alt"></i></span>
+              <h3>Direct contact data</h3>
+              <p>
+                2M+ verified emails & direct dials for CIOs, IT directors &
+                channel chiefs.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon"><i class="fas fa-chart-pie"></i></span>
+              <h3>Tech stack insights</h3>
+              <p>
+                See Microsoft Gold, AWS Advanced, Cisco certified MSPs before you
+                reach out.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon"><i class="fas fa-sync-alt"></i></span>
+              <h3>Weekly refreshes</h3>
+              <p>
+                Records re-validated every 45 days. Fresh data, fewer bounces.
+              </p>
+            </div>
           </div>
-          <div class="value-card">
-            <span class="value-icon"><i class="fas fa-chart-pie"></i></span>
-            <h3>Tech stack insights</h3>
-            <p>
-              See Microsoft Gold, AWS Advanced, Cisco certified MSPs before you
-              reach out.
-            </p>
+        </section>
+
+      <!-- Key data attributes - full width strip -->
+      <section class="data-attr-section">
+        <div class="data-attr">
+          <div class="attr-item">
+            <i class="fas fa-building"></i><br /><strong>150k+ companies</strong>
           </div>
-          <div class="value-card">
-            <span class="value-icon"><i class="fas fa-sync-alt"></i></span>
-            <h3>Weekly refreshes</h3>
-            <p>
-              Records re-validated every 45 days. Fresh data, fewer bounces.
-            </p>
+          <div class="attr-item">
+            <i class="fas fa-user-tie"></i><br /><strong>2M+ contacts</strong>
+            (CIOs, IT directors)
+          </div>
+          <div class="attr-item">
+            <i class="fas fa-tags"></i><br /><strong>50+ data points</strong> per
+            MSP
+          </div>
+          <div class="attr-item">
+            <i class="fas fa-microchip"></i><br /><strong>Tech stack</strong> &
+            certifications
+          </div>
+          <div class="attr-item">
+            <i class="fas fa-chart-line"></i><br /><strong
+              >Historic trends</strong
+            >
+            since 2015
           </div>
         </div>
       </section>
-
-      <!-- Key data attributes -->
-      <div class="data-attr">
-        <div class="attr-item">
-          <i class="fas fa-building"></i><br /><strong>150k+ companies</strong>
-        </div>
-        <div class="attr-item">
-          <i class="fas fa-user-tie"></i><br /><strong>2M+ contacts</strong>
-          (CIOs, IT directors)
-        </div>
-        <div class="attr-item">
-          <i class="fas fa-tags"></i><br /><strong>50+ data points</strong> per
-          MSP
-        </div>
-        <div class="attr-item">
-          <i class="fas fa-microchip"></i><br /><strong>Tech stack</strong> &
-          certifications
-        </div>
-        <div class="attr-item">
-          <i class="fas fa-chart-line"></i><br /><strong
-            >Historic trends</strong
-          >
-          since 2015
-        </div>
-      </div>
 
       <!-- 5. Exclusive reports & datasets -->
       <section class="section-reports" aria-labelledby="reports-heading">
@@ -1079,63 +1081,6 @@
                 }
               }
             });
-          });
-
-        // Charts (simplified)
-        const growthEl = document.getElementById("growthChart");
-        const regionEl = document.getElementById("regionChart");
-        const serviceEl = document.getElementById("serviceChart");
-        if (growthEl && typeof Chart !== "undefined")
-          new Chart(growthEl, {
-            type: "line",
-            data: {
-              labels: ["2015", "2017", "2019", "2021", "2023", "2025"],
-              datasets: [
-                {
-                  data: [80, 95, 115, 135, 148, 162],
-                  borderColor: "#d62828",
-                  tension: 0.2,
-                },
-              ],
-            },
-            options: {
-              responsive: true,
-              maintainAspectRatio: false,
-              plugins: { legend: { display: false } },
-            },
-          });
-        if (regionEl && typeof Chart !== "undefined")
-          new Chart(regionEl, {
-            type: "doughnut",
-            data: {
-              labels: ["NA", "EU", "APAC", "RoW"],
-              datasets: [
-                {
-                  data: [45, 30, 20, 5],
-                  backgroundColor: ["#003f88", "#d62828", "#5a189a", "#9d4edd"],
-                },
-              ],
-            },
-            options: {
-              responsive: true,
-              maintainAspectRatio: false,
-              plugins: { legend: { display: false } },
-            },
-          });
-        if (serviceEl && typeof Chart !== "undefined")
-          new Chart(serviceEl, {
-            type: "bar",
-            data: {
-              labels: ["Cloud", "Security", "Help Desk", "Networking"],
-              datasets: [
-                { data: [65, 58, 42, 39], backgroundColor: "#d62828" },
-              ],
-            },
-            options: {
-              responsive: true,
-              maintainAspectRatio: false,
-              plugins: { legend: { display: false } },
-            },
           });
 
         // MSP Accordion (one open at a time)
