@@ -3,248 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Top 10 Backup Solutions Ranking 2026 | Best MSP Backup Software | InfoMSP</title>
-  <meta name="description" content="Ranked: The best backup solutions for MSPs, enterprises, and small businesses. Compare top 10 backup software with disaster recovery and multi-tenancy features.">
-  <meta name="keywords" content="enterprise backup solutions, top 10 backup software, cloud backup solutions for small business, backup disaster recovery solutions, backup solutions for business, backup solutions for small business, msp backup solutions">
+  <title>Top 10 Email Security Solutions - 2026 | Best Cloud Email Security | InfoMSP</title>
+  <meta name="description" content="Top 10 Email Security Solutions - 2026: Ranking the best email security services, including Mimecast vs Proofpoint, Proofpoint vs Barracuda, and Mimecast vs Barracuda. Compare features, API vs SEG, and choose the best email security for your business.">
+  <meta name="keywords" content="email security, email security services, email security solutions, cloud email security, best email security, top email security tools, MSP email security, Acronis email security, Mimecast, anti-phishing, email protection, business email security, mimecast vs proofpoint, proofpoint vs mimecast, mimecast seg vs api email security comparison, proofpoint vs mimecast vs barracuda, mimecast vs barracuda">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     * { font-family: 'Inter', sans-serif; }
-    :root{
-      --brand-navy:#0B2B5E;   /* matches logo dark blue */
-      --brand-indigo:#4B3BBD; /* matches logo purple/indigo */
-      --brand-red:#D72638;    /* matches logo red */
-      --ink:#0f172a;
-    }
-    body { background: #f6f8fc; scroll-behavior: smooth; margin: 0; padding: 0; color: var(--ink); }
-    .gradient-bg { background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-indigo) 100%); }
+    body { background: #f8fafc; margin: 0; padding: 0; }
+    .gradient-bg { background: linear-gradient(135deg, #0B2B5E 0%, #123e6e 100%); }
     .rank-1-bg { background: linear-gradient(135deg, #FFD966 0%, #FFB347 100%); }
     .rank-2-bg { background: linear-gradient(135deg, #E0E0E0 0%, #B0B0B0 100%); }
     .rank-3-bg { background: linear-gradient(135deg, #E6B87E 0%, #C97E3A 100%); }
     .rank-card { transition: all 0.25s ease; border: 1px solid rgba(0,0,0,0.05); }
-    .rank-card:hover { transform: translateY(-4px); box-shadow: 0 20px 30px -12px rgba(0,0,0,0.12); border-color: rgba(75,59,189,0.22); }
-    .keyword-badge { display: inline-block; background: rgba(75,59,189,0.08); color: #2b2470; font-size: 0.7rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 30px; margin: 0.2rem 0.3rem; border: 1px solid rgba(75,59,189,0.18); }
+    .rank-card:hover { transform: translateY(-4px); box-shadow: 0 20px 30px -12px rgba(0,0,0,0.12); border-color: rgba(59,130,246,0.2); }
+    .keyword-badge { display: inline-block; background: #f0f9ff; color: #0369a1; font-size: 0.7rem; font-weight: 600; padding: 0.25rem 0.6rem; border-radius: 30px; margin: 0.2rem 0.3rem; border: 1px solid #e0f2fe; }
     .capability-icon { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.7rem; background: #f9fafb; padding: 0.2rem 0.5rem; border-radius: 20px; color: #1f2937; border: 1px solid #e5e7eb; }
-    .capability-icon i { font-size: 0.7rem; color: var(--brand-indigo); width: 1rem; }
+    .capability-icon i { font-size: 0.7rem; color: #3b82f6; width: 1rem; }
     [data-tooltip] { position: relative; cursor: help; }
     [data-tooltip]:before { content: attr(data-tooltip); position: absolute; bottom: 125%; left: 50%; transform: translateX(-50%); background: #1e293b; color: white; padding: 0.25rem 0.5rem; border-radius: 0.25rem; font-size: 0.65rem; white-space: nowrap; display: none; z-index: 10; }
     [data-tooltip]:hover:before { display: block; }
-
-    /* Brand utility classes (works alongside Tailwind) */
-    .text-brand { color: var(--brand-indigo); }
-    .text-brand-navy { color: var(--brand-navy); }
-    .text-brand-red { color: var(--brand-red); }
-    .bg-brand { background: var(--brand-indigo); }
-    .bg-brand-navy { background: var(--brand-navy); }
-    .bg-brand-red { background: var(--brand-red); }
-    .ring-brand { --tw-ring-color: rgba(75,59,189,0.35); }
-    .border-brand { border-color: rgba(75,59,189,0.28) !important; }
-    .btn-brand { background: linear-gradient(135deg, var(--brand-indigo), var(--brand-navy)); }
-    .btn-brand:hover { filter: brightness(1.05); }
-    .btn-outline-brand { border: 1px solid rgba(75,59,189,0.35); color: var(--brand-indigo); background: rgba(255,255,255,0.7); }
-    .btn-outline-brand:hover { background: rgba(75,59,189,0.08); }
-    /* FAQ accordion (no CTA styling) */
-    .faq-item { border: 1px solid #e5e7eb; border-radius: 0.75rem; background: #fff; overflow: hidden; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
-    .faq-item summary { list-style: none; cursor: pointer; padding: 1rem 1.25rem; font-weight: 600; color: #0f172a; display: flex; align-items: flex-start; gap: 0.5rem; transition: background 0.15s ease; }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary::after { content: '+'; margin-left: auto; font-weight: 700; color: var(--brand-indigo); flex-shrink: 0; }
-    .faq-item[open] summary::after { content: '−'; }
-    .faq-item summary:hover { background: #f8fafc; }
-    .faq-item .faq-body { padding: 0 1.25rem 1.15rem 1.25rem; color: #475569; font-size: 0.9375rem; line-height: 1.65; border-top: 1px solid #f1f5f9; }
-    .faq-item[open] .faq-body { padding-top: 0.85rem; }
-    .text-link-brand { color: var(--brand-indigo); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(75,59,189,0.35); }
-    .text-link-brand:hover { text-decoration-color: var(--brand-indigo); }
   </style>
 </head>
-<body class="antialiased">
+<body>
 
 <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-8 md:py-12">
   
-  
-
   <!-- HERO SECTION -->
   <div class="text-center mb-12">
-    <div class="inline-flex items-center gap-2 bg-white text-slate-800 text-xs font-bold px-4 py-1.5 rounded-full mb-4 border border-slate-200 shadow-sm">
-      <i class="fas fa-trophy"></i> OFFICIAL RANKING 2026
+    <div class="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 text-xs font-bold px-4 py-1.5 rounded-full mb-4">
+      <i class="fas fa-calendar-alt"></i> 2026 EDITION | OFFICIAL RANKING
     </div>
-    <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
-      Top 10 Backup Solutions (2026) <br><span class="text-brand">Ranked for MSPs, SMBs & Enterprise</span>
-    </h1>
-    <p class="text-lg text-slate-600 max-w-3xl mx-auto mt-5 leading-relaxed">
-      Compare the best <strong>MSP backup solutions</strong>, <strong>enterprise backup software</strong>, and <strong>cloud backup for small business</strong>—with ransomware resilience, multi-tenant management, and fast recovery built in.
+    <h1 class="text-4xl md:text-5xl font-extrabold text-slate-800 tracking-tight">Top 10 Email Security Solutions <span class="text-blue-700">- 2026</span></h1>
+    <p class="text-lg text-gray-600 max-w-3xl mx-auto mt-5 leading-relaxed">
+      Discover the <strong>best email security services</strong> for 2026. Our independent ranking evaluates <strong>cloud email security platforms</strong>, anti‑phishing, DLP, and advanced threat protection – including industry leaders like <strong>Acronis, Proofpoint, Mimecast, and Microsoft Defender</strong>. Perfect for MSPs and businesses seeking top‑tier <strong>email security solutions</strong>.
     </p>
     <div class="flex flex-wrap justify-center gap-3 mt-6">
-      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-slate-200"><i class="fas fa-chart-line mr-1 text-brand"></i> Scoring by 10+ criteria</span>
-      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-slate-200"><i class="fas fa-shield-virus mr-1 text-brand"></i> Immutable / anti-ransomware</span>
-      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-slate-200"><i class="fas fa-users mr-1 text-brand"></i> Multi-tenant & MSP-ready</span>
+      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-gray-200"><i class="fas fa-fish text-blue-600 mr-1"></i> Anti‑phishing</span>
+      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-gray-200"><i class="fas fa-lock text-blue-600 mr-1"></i> DLP & Encryption</span>
+      <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm border border-gray-200"><i class="fas fa-cloud-upload-alt text-blue-600 mr-1"></i> Email Continuity</span>
     </div>
-    <p class="mt-7 text-sm text-slate-600">
-      <a href="#compare" class="text-link-brand">Feature comparison table</a>
-      <span class="mx-2 text-slate-300" aria-hidden="true">·</span>
-      <a href="#choosing-backup" class="text-link-brand">How to evaluate backup vendors</a>
-      <span class="mx-2 text-slate-300" aria-hidden="true">·</span>
-      <a href="#faq" class="text-link-brand">Common questions</a>
-    </p>
-    <p class="text-xs text-slate-500 mt-4">Includes cloud, hybrid, and appliance-based backup + disaster recovery solutions for managed IT providers.</p>
   </div>
 
   <!-- COMPARISON TABLE -->
   <div id="compare" class="mb-14">
-    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4"><i class="fas fa-table-list text-brand mr-2"></i> Feature Comparison Table</h2>
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4"><i class="fas fa-table-list text-blue-600 mr-2"></i> Feature Comparison: Top Email Security Providers (2026)</h2>
     <div class="overflow-x-auto rounded-xl border border-gray-200 bg-white shadow-sm">
       <table class="min-w-full text-sm text-left">
         <thead class="bg-gray-50 text-gray-700 text-xs font-semibold uppercase border-b border-gray-200">
-          <tr><th class="px-5 py-4">Rank</th><th class="px-5 py-4">Vendor</th><th class="px-5 py-4">Deployment</th><th class="px-5 py-4">Multi-Tenant</th><th class="px-5 py-4">Ransomware protection</th><th class="px-5 py-4">Best for</th><th class="px-5 py-4">Ease of use</th><th class="px-5 py-4">Website</th></tr>
+          <tr><th class="px-5 py-4">Rank</th><th class="px-5 py-4">Vendor</th><th class="px-5 py-4">Deployment</th><th class="px-5 py-4">Multi‑Tenant</th><th class="px-5 py-4">Anti‑Phishing</th><th class="px-5 py-4">DLP</th><th class="px-5 py-4">Best for</th><th class="px-5 py-4">Ease of use</th><th class="px-5 py-4">Website</th>   </tr>
         </thead>
         <tbody id="comparisonTableBody"></tbody>
-      </table>
+       </table>
     </div>
   </div>
 
   <!-- FILTER SECTION -->
   <div id="filters" class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 mb-10">
     <div class="flex flex-wrap justify-between items-center border-b border-gray-100 pb-3 mb-4">
-      <h2 class="text-lg font-bold text-slate-900"><i class="fas fa-sliders-h text-brand mr-2"></i>Filter ranking results</h2>
+      <h2 class="text-lg font-bold text-gray-800"><i class="fas fa-sliders-h text-blue-600 mr-2"></i>Filter Email Security Rankings</h2>
       <button id="resetFiltersBtn" class="text-sm bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition"><i class="fas fa-undo-alt mr-1"></i> Reset all</button>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-server mr-1"></i> Deployment type</label><div id="deploymentFilters" class="flex flex-wrap gap-2"></div></div>
-      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-shield-virus mr-1"></i> Ransomware protection</label><select id="ransomwareFilter" class="w-full border border-gray-300 rounded-lg px-3 py-2 bg-white"><option value="all">All solutions</option><option value="yes">Yes (immutable / anti-ransomware)</option><option value="no">No</option></select></div>
-      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-building mr-1"></i> Multi-tenant dashboard</label><select id="multitenantFilter" class="w-full border border-gray-300 rounded-lg px-3 py-2 bg-white"><option value="all">All</option><option value="yes">Multi-tenant supported</option><option value="no">Single-tenant only</option></select></div>
+      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-server mr-1"></i> Deployment</label><div id="deploymentFilters" class="flex flex-wrap gap-2"></div></div>
+      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-fish mr-1"></i> Anti‑Phishing</label><select id="phishingFilter" class="w-full border border-gray-300 rounded-lg px-3 py-2 bg-white"><option value="all">All</option><option value="yes">Advanced AI‑based</option><option value="standard">Standard filtering</option></select></div>
+      <div><label class="block text-sm font-semibold text-gray-700 mb-2"><i class="fas fa-building mr-1"></i> Multi‑tenant</label><select id="multitenantFilter" class="w-full border border-gray-300 rounded-lg px-3 py-2 bg-white"><option value="all">All</option><option value="yes">Multi‑tenant supported</option><option value="no">Single‑tenant only</option></select></div>
     </div>
-    <div class="mt-4 text-xs text-gray-500"><i class="far fa-chart-bar mr-1"></i> <span id="resultCount">10</span> solutions in ranking</div>
+    <div class="mt-4 text-xs text-gray-500"><i class="far fa-chart-bar mr-1"></i> <span id="resultCount">10</span> email security solutions in ranking</div>
   </div>
 
-  <!-- RANKING LIST - VENDOR DESCRIPTIONS WITH EXTRA DETAILS -->
+  <!-- RANKING LIST - VENDOR DESCRIPTIONS -->
   <div id="ranking-list" class="mb-16">
-    <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center gap-2"><i class="fas fa-chart-simple text-brand-red"></i> The Official Top 10 Ranking</h2>
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center gap-2"><i class="fas fa-chart-simple text-yellow-500"></i> The Official Top 10 Email Security Ranking (2026)</h2>
     <div class="grid gap-5" id="rankingGrid"></div>
   </div>
 
-  <!-- KEYWORD LEADERS SECTION -->
-  <div class="rounded-xl p-6 mb-14 border border-slate-200 shadow-sm bg-white">
-    <div>
-      <h2 class="text-2xl font-bold text-slate-900 mb-1"><i class="fas fa-trophy text-brand mr-2"></i> Keyword Leaders</h2>
-      <p class="text-sm text-slate-600">Quick picks for common searches: enterprise backup, cloud backup SMB, and backup disaster recovery solutions. Use the <a href="#compare" class="text-link-brand">comparison table</a> above for side-by-side criteria.</p>
+  <!-- NEW: Vendor Comparison Guide (Mimecast vs Proofpoint vs Barracuda, API vs SEG) -->
+  <div class="bg-white rounded-xl shadow-md border border-gray-200 p-6 md:p-8 mb-14">
+    <h2 class="text-2xl font-bold text-gray-800 mb-4"><i class="fas fa-balance-scale text-blue-600 mr-2"></i> Vendor Comparison: Mimecast vs Proofpoint vs Barracuda (2026)</h2>
+    <p class="text-gray-600 mb-4">Choosing between the top email security vendors? We compare <strong>Mimecast vs Proofpoint</strong>, <strong>Proofpoint vs Mimecast vs Barracuda</strong>, and the key architectural debate: <strong>Mimecast SEG vs API email security</strong>.</p>
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+      <div class="border rounded-lg p-4 bg-gray-50">
+        <h3 class="font-bold text-lg text-blue-800 mb-2">Mimecast</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Best for email continuity & archiving</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Secure Email Gateway (SEG) model</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Strong MSP program with multi‑tenant</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Integrated threat intelligence</li>
+        </ul>
+      </div>
+      <div class="border rounded-lg p-4 bg-gray-50">
+        <h3 class="font-bold text-lg text-blue-800 mb-2">Proofpoint</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Enterprise‑grade AI phishing detection</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Advanced DLP and insider threat</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Target attack protection (TAP)</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Ideal for large enterprises & MSSPs</li>
+        </ul>
+      </div>
+      <div class="border rounded-lg p-4 bg-gray-50">
+        <h3 class="font-bold text-lg text-blue-800 mb-2">Barracuda</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Flexible hybrid (cloud + appliance)</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Strong email encryption & archiving</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> MSP‑friendly multi‑tenant portal</li>
+          <li><i class="fas fa-check-circle text-green-600 mr-1"></i> Cost‑effective for SMBs</li>
+        </ul>
+      </div>
     </div>
-    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-4">
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">Enterprise backup software</span><br><span class="text-brand font-semibold">Veeam Data Platform</span></div>
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">Cloud backup for small business</span><br><span class="text-brand font-semibold">Druva / Cove (N-able)</span></div>
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">Backup disaster recovery solutions</span><br><span class="text-brand font-semibold">Datto BCDR / Acronis</span></div>
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">MSP backup solutions</span><br><span class="text-brand font-semibold">NinjaOne</span></div>
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">Backup solutions for business</span><br><span class="text-brand font-semibold">Acronis Cyber Protect</span></div>
-      <div class="bg-slate-50 p-3 rounded-lg border border-slate-200"><span class="font-bold">Small business backup solutions</span><br><span class="text-brand font-semibold">MSP360 / Cove</span></div>
+    <div class="mt-6 p-4 bg-blue-50 rounded-lg border border-blue-200">
+      <p class="text-sm text-gray-700"><strong>🔍 Mimecast SEG vs API email security comparison:</strong> Traditional Secure Email Gateways (SEG) like Mimecast route email through an external proxy, offering full content inspection, continuity, and archiving. API‑based solutions (e.g., Avanan) integrate directly with Microsoft 365/Google Workspace, enabling faster deployment and zero‑MX change. The choice depends on your architecture – SEG is ideal for continuity and compliance, while API‑first suits cloud‑native orgs.</p>
+      <p class="text-sm text-gray-700 mt-2"><strong>⚖️ Proofpoint vs Mimecast vs Barracuda:</strong> For enterprise threat protection, Proofpoint leads; for continuity and archiving, Mimecast excels; for hybrid environments and cost efficiency, Barracuda is a strong contender. Our ranking above provides side‑by‑side feature comparison.</p>
     </div>
   </div>
 
-  <!-- WHY MSPs NEED BACKUP + STATS -->
+  <!-- KEYWORD LEADERS SECTION with Mimecast -->
+  <div class="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-xl p-6 mb-14 border border-indigo-100 shadow-sm">
+    <h2 class="text-2xl font-bold text-gray-800 mb-2"><i class="fas fa-trophy text-yellow-600 mr-2"></i> 2026 Category Leaders – Best Email Security by Use Case</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-4">
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">🏆 Best Overall Email Security</span><br><span class="text-blue-700">Acronis Cyber Protect Cloud</span></div>
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">🔒 Best Cloud Email Security</span><br><span class="text-blue-700">Microsoft Defender / Avanan</span></div>
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">🛡️ Best MSP Email Security</span><br><span class="text-blue-700">Acronis / Hornetsecurity</span></div>
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">🏢 Best Enterprise Email Security</span><br><span class="text-blue-700">Proofpoint</span></div>
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">📧 Best Email Continuity (Mimecast)</span><br><span class="text-blue-700">Mimecast</span></div>
+      <div class="bg-white p-3 rounded-lg shadow-sm"><span class="font-bold">🐟 Best Anti‑Phishing</span><br><span class="text-blue-700">IRONSCALES / Abnormal</span></div>
+    </div>
+  </div>
+
+  <!-- WHY EMAIL SECURITY MATTERS + STATS -->
   <div class="gradient-bg text-white rounded-xl p-6 md:p-8 my-14 shadow-md">
     <div class="grid md:grid-cols-2 gap-8 items-center">
-      <div><h2 class="text-2xl font-bold mb-3"><i class="fas fa-chart-line mr-2 text-cyan-300"></i> Why MSPs need backup solutions</h2>
-        <ul class="space-y-2 text-gray-100"><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Protect client data from ransomware & human error</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Ensure SLA compliance & avoid costly downtime</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Enable Disaster Recovery as a Service (DRaaS)</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Increase recurring revenue with high-margin bundles</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> 3-2-1 backup rule: 3 copies, 2 media, 1 offsite</li></ul>
+      <div><h2 class="text-2xl font-bold mb-3"><i class="fas fa-chart-line mr-2 text-cyan-300"></i> Why Invest in Cloud Email Security (2026)</h2>
+        <ul class="space-y-2 text-gray-100"><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> 94% of malware is delivered via email (Verizon DBIR)</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Business Email Compromise (BEC) attacks cost billions annually</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Protect brand reputation and client trust with top‑tier <strong>email security services</strong></li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Meet compliance (GDPR, HIPAA, FINRA) with DLP & archiving</li><li><i class="fas fa-check-circle text-cyan-300 mr-2"></i> Enable MSPs to offer value‑added security bundles</li></ul>
       </div>
       <div class="bg-white/10 backdrop-blur-sm p-5 rounded-lg text-center"><p class="text-4xl font-black">150K+</p><p class="text-sm uppercase tracking-wider">MSPs & MSSPs in directory</p></div>
-    </div>
-  </div>
-
-  <!-- HOW TO EVALUATE BACKUP VENDORS -->
-  <div id="choosing-backup" class="mb-14 scroll-mt-8">
-    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2"><i class="fas fa-clipboard-check text-brand mr-2"></i> How to evaluate backup vendors</h2>
-    <p class="text-slate-600 max-w-3xl mb-6">Before you shortlist a platform, align technical requirements with how you operate as an MSP: tenant isolation, recovery time, and how billing maps to your stack.</p>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
-        <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center mb-3"><i class="fas fa-layer-group text-brand"></i></div>
-        <h3 class="font-bold text-slate-900 mb-2">Multi-tenancy &amp; access</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Separate client scopes, role-based admin, and audit trails reduce cross-tenant risk and simplify compliance reviews.</p>
-      </div>
-      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
-        <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center mb-3"><i class="fas fa-bolt text-brand"></i></div>
-        <h3 class="font-bold text-slate-900 mb-2">Recovery objectives</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Clarify RPO/RTO per workload type. Test restores regularly—backup without verified recovery is only partial protection.</p>
-      </div>
-      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm md:col-span-2 lg:col-span-1">
-        <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center mb-3"><i class="fas fa-puzzle-piece text-brand"></i></div>
-        <h3 class="font-bold text-slate-900 mb-2">PSA, RMM &amp; storage fit</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Native ticketing and billing hooks save hours. If you bring your own object storage, confirm egress, immutability, and regional residency up front.</p>
-      </div>
     </div>
   </div>
 
   <!-- ABOUT INFOMSP -->
   <div class="bg-white rounded-xl shadow-md border border-gray-200 p-6 md:p-8 my-12">
     <div class="flex flex-col md:flex-row gap-6 items-start">
-      <div class="flex-1"><span class="text-brand text-sm font-semibold"><i class="fas fa-chart-simple"></i> Your competitive edge</span><h2 class="text-2xl font-bold mt-1">About InfoMSP</h2><p class="text-gray-600 mt-2">InfoMSP is the largest MSP & MSSP directory with <strong class="text-brand">150,000+ companies globally</strong>. We provide:</p><ul class="mt-3 space-y-1 text-gray-700"><li><i class="fas fa-check text-green-600 w-5"></i> MSP & MSSP directory & verified reviews</li><li><i class="fas fa-chart-simple text-green-600 w-5"></i> Vendor rankings & intent data (active buyers)</li><li><i class="fas fa-envelope text-green-600 w-5"></i> C-level contact database (CIOs, CTOs, MSP owners)</li><li><i class="fas fa-bullhorn text-green-600 w-5"></i> Lead generation & featured listings in Top 10 rankings</li></ul><div class="mt-5 flex gap-3 flex-wrap"><span class="bg-slate-50 text-slate-800 px-4 py-1.5 rounded-full text-sm border border-slate-200"><i class="fas fa-chart-line text-brand"></i> 2.3K+ vendor comparisons / month</span><span class="bg-slate-50 text-slate-800 px-4 py-1.5 rounded-full text-sm border border-slate-200"><i class="fas fa-star text-brand-red"></i> 98% buyer satisfaction</span></div></div>
-      <div class="flex-1 bg-gray-50 rounded-lg p-5 border border-slate-200"><i class="fas fa-chart-pie text-3xl text-brand mb-3"></i><p class="font-bold text-slate-900">Vendor visibility</p><p class="text-sm text-gray-600 mt-2 leading-relaxed">Rankings on InfoMSP reach MSPs comparing backup, DR, and security stacks. Partnership and listing options are handled through the main InfoMSP site—no form required on this page.</p></div>
+      <div class="flex-1"><span class="text-blue-600 text-sm font-semibold"><i class="fas fa-chart-simple"></i> Your competitive edge</span><h2 class="text-2xl font-bold mt-1">📢 About InfoMSP</h2><p class="text-gray-600 mt-2">InfoMSP is the largest MSP & MSSP directory with <strong class="text-blue-700">150,000+ companies globally</strong>. We provide:</p><ul class="mt-3 space-y-1 text-gray-700"><li><i class="fas fa-check text-green-600 w-5"></i> MSP & MSSP directory & verified reviews</li><li><i class="fas fa-chart-simple text-green-600 w-5"></i> Vendor rankings & intent data (active buyers)</li><li><i class="fas fa-envelope text-green-600 w-5"></i> C-level contact database (CIOs, CTOs, MSP owners)</li><li><i class="fas fa-bullhorn text-green-600 w-5"></i> Lead generation & featured listings in Top 10 rankings</li></ul><div class="mt-5 flex gap-3 flex-wrap"><span class="bg-blue-100 text-blue-800 px-4 py-1.5 rounded-full text-sm"><i class="fas fa-chart-line"></i> 2.3K+ vendor comparisons / month</span><span class="bg-blue-100 text-blue-800 px-4 py-1.5 rounded-full text-sm"><i class="fas fa-star"></i> 98% buyer satisfaction</span></div></div>
+      <div class="flex-1 bg-gray-50 rounded-lg p-5 text-center"><i class="fas fa-chart-pie text-4xl text-blue-600 mb-2"></i><p class="font-bold">Vendors: get featured in rankings</p><p class="text-sm text-gray-500">Reach 150K+ MSPs actively searching for email security solutions</p><button class="mt-3 bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold shadow hover:bg-blue-700 transition" onclick="document.getElementById('vendorForm').scrollIntoView({behavior:'smooth'})">Claim your spot →</button></div>
     </div>
   </div>
 
   <!-- FAQ -->
-  <div id="faq" class="my-14 scroll-mt-8 w-full max-w-full mx-auto">
-    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2 text-center"><i class="fas fa-question-circle text-brand mr-2"></i> Frequently asked questions</h2>
-    <p class="text-slate-600 mb-6 max-w-3xl mx-auto text-center">Straight answers on MSP backup, how this ranking is built, and what to look for when you compare vendors.</p>
-    <div class="space-y-3 w-full max-w-full mx-auto">
-      <details class="faq-item">
-        <summary><i class="fas fa-database text-brand mt-0.5"></i><span>What is an MSP backup solution?</span></summary>
-        <div class="faq-body">It is a platform that lets managed service providers protect, monitor, and restore client data across on-premises, cloud, and hybrid estates—usually with a multi-tenant console, centralized policies, and reporting that fits how MSPs bill and support many organizations.</div>
-      </details>
-      <details class="faq-item">
-        <summary><i class="fas fa-trophy text-brand mt-0.5"></i><span>What is the best backup solution for MSPs?</span></summary>
-        <div class="faq-body">There is no single winner: shops that want RMM plus backup often lean toward unified stacks; security-first MSPs may prefer backup bundled with EDR and patch; enterprise-heavy practices often standardize on mature VM and cloud mobility. Use the filters and comparison table above to match deployment, multi-tenancy, and DR depth to your clients.</div>
-      </details>
-      <details class="faq-item">
-        <summary><i class="fas fa-filter text-brand mt-0.5"></i><span>How did we rank these solutions?</span></summary>
-        <div class="faq-body">We weighted multi-tenant operations, immutable or anti-ransomware controls, deployment options (cloud, hybrid, appliance), partner and customer scale, day-to-day usability, and how commonly each appears in real MSP buying conversations—not a single paid placement.</div>
-      </details>
-      <details class="faq-item">
-        <summary><i class="fas fa-shield-virus text-brand mt-0.5"></i><span>Why do immutable backups and ransomware protection matter?</span></summary>
-        <div class="faq-body">Ransomware and insider threats often target backup catalogs and admin accounts. Immutable or write-once storage, air-gapped copies, and tamper-evident retention make it much harder for an attacker to destroy the last good restore point—so recovery stays possible when clients need it most.</div>
-      </details>
-      <details class="faq-item">
-        <summary><i class="fas fa-cloud text-brand mt-0.5"></i><span>Cloud, hybrid, or appliance-based backup—which should I choose?</span></summary>
-        <div class="faq-body">Cloud-native fits low-touch, distributed workforces and strong offsite defaults. Hybrid balances local speed with offsite durability. Appliance-plus-cloud BCDR suits strict RTO targets and instant virtualization scenarios. Pick based on client latency, compliance residency, and how you want to price storage and hardware in your agreements.</div>
-      </details>
-    </div>
+  <div id="faq" class="my-14">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6"><i class="fas fa-question-circle text-blue-600 mr-2"></i> Frequently Asked Questions About Email Security (2026)</h2>
+    <div class="space-y-4"><div class="bg-white p-5 rounded-xl shadow-sm border"><p class="font-semibold"><i class="fas fa-envelope text-blue-500 mr-2"></i> What is email security?</p><p class="text-gray-600 mt-1"><strong>Email security</strong> refers to technologies that protect email accounts and communications from unauthorized access, malware, phishing, and data breaches. Modern <strong>email security solutions</strong> include cloud email security gateways, API‑based protection, and integrated suites like Acronis Cyber Protect.</p></div><div class="bg-white p-5 rounded-xl shadow-sm border"><p class="font-semibold"><i class="fas fa-trophy text-blue-500 mr-2"></i> What are the best email security services for 2026?</p><p class="text-gray-600 mt-1">Based on our ranking, <strong>Acronis Cyber Protect Cloud</strong> takes the #1 spot for its unified backup + email security approach. Other top contenders include <strong>Mimecast</strong> for continuity, Proofpoint for enterprise, and Microsoft Defender for native Microsoft 365 protection.</p></div><div class="bg-white p-5 rounded-xl shadow-sm border"><p class="font-semibold"><i class="fas fa-filter text-blue-500 mr-2"></i> How does Mimecast compare to Proofpoint and Barracuda?</p><p class="text-gray-600 mt-1">Our <strong>Mimecast vs Proofpoint vs Barracuda</strong> comparison shows: Mimecast excels in email continuity and archiving; Proofpoint leads in AI‑driven enterprise threat protection; Barracuda offers flexible hybrid deployment and cost‑effectiveness. For a detailed <strong>Mimecast SEG vs API email security comparison</strong>, traditional SEGs like Mimecast route email via proxy, while API‑based solutions integrate directly with Microsoft 365.</p></div><div class="bg-white p-5 rounded-xl shadow-sm border"><p class="font-semibold"><i class="fas fa-cloud-upload-alt text-blue-500 mr-2"></i> What is cloud email security?</p><p class="text-gray-600 mt-1"><strong>Cloud email security</strong> delivers protection via the cloud rather than on‑premise hardware. It includes services like API‑based scanning (Avanan), secure email gateways (<strong>Mimecast</strong>, Barracuda), and integrated platforms (Acronis, Microsoft Defender).</p></div></div>
   </div>
 
  
+</div>
 
 <script>
-  // Extended data with additional capabilities
+  // Data for top 10 email security tools - 2026 ranking with Acronis at #1
   const solutionsData = [
-    { rank:1, name:"NinjaOne", deployment:"Cloud-native", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"All-in-one RMM + backup", easeOfUse:"⭐⭐⭐⭐⭐", description:"NinjaOne delivers a cloud-native backup platform tightly integrated with its RMM. MSPs gain unified visibility, rapid deployment, and automated policy enforcement. Ideal for scaling shops that want to consolidate tools.",
-      website:"https://www.ninjaone.com", partners:"2,500+", customers:"10,000+", integrations:"Native RMM", compliance:"SOC2, GDPR", whiteLabel:"Yes (full branding)", freeTrial:"Yes" },
-    { rank:2, name:"Acronis Cyber Protect Cloud", deployment:"Hybrid", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Security + backup bundle", easeOfUse:"⭐⭐⭐⭐", description:"Acronis fuses backup with AI-powered anti-malware, endpoint protection, and patch management. The multi-tenant console simplifies cybersecurity bundles, making it a favorite for MSPs selling resilience as a service.",
-      website:"https://www.acronis.com", partners:"15,000+", customers:"750,000+", integrations:"ConnectWise, Autotask, Kaseya", compliance:"SOC2, ISO27001, HIPAA", whiteLabel:"Yes (private cloud)", freeTrial:"Yes (30-day)" },
-    { rank:3, name:"NAKIVO Backup & Replication", deployment:"Hybrid", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"VMware/Hyper-V environments", easeOfUse:"⭐⭐⭐⭐", description:"NAKIVO focuses on virtual infrastructure with lightning-fast VM backup and replication. Cost-effective licensing and built-in ransomware protection appeal to MSPs managing dense virtualization fleets.",
-      website:"https://www.nakivo.com", partners:"3,500+", customers:"28,000+", integrations:"VMware, Hyper-V, AWS", compliance:"GDPR, SOC2", whiteLabel:"Yes (MSP program)", freeTrial:"Yes (15-day)" },
-    { rank:4, name:"MSP360 Backup", deployment:"Cloud", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Cost control & BYO storage", easeOfUse:"⭐⭐⭐⭐", description:"MSP360 offers ultimate flexibility with bring-your-own-storage (AWS, Wasabi, Backblaze). White-label capabilities and per-device billing give MSPs precise cost control and branding options.",
-      website:"https://www.msp360.com", partners:"8,000+", customers:"45,000+", integrations:"ConnectWise, Autotask, Syncro", compliance:"GDPR, HIPAA", whiteLabel:"Yes (full white-label)", freeTrial:"Yes (15-day)" },
-    { rank:5, name:"Druva Data Security Cloud", deployment:"Cloud-native", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Cloud-first MSPs", easeOfUse:"⭐⭐⭐⭐⭐", description:"100% SaaS, Druva eliminates hardware while providing global deduplication and AI-driven threat detection. Perfect for MSPs targeting compliance-heavy industries and remote workforces.",
-      website:"https://www.druva.com", partners:"1,200+", customers:"5,000+", integrations:"Salesforce, AWS, Microsoft", compliance:"SOC2, HIPAA, FINRA", whiteLabel:"No", freeTrial:"Yes" },
-    { rank:6, name:"Veeam Data Platform", deployment:"Hybrid", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Enterprise & large clients", easeOfUse:"⭐⭐⭐⭐", description:"Veeam remains the gold standard for enterprise backup. Its immutable backups, cross-cloud mobility, and service provider console make it the go-to for MSPs serving Fortune 500 clients.",
-      website:"https://www.veeam.com", partners:"35,000+", customers:"450,000+", integrations:"ConnectWise, ServiceNow, Kaseya", compliance:"SOC2, ISO27001", whiteLabel:"Yes (VCSP)", freeTrial:"Yes (30-day)" },
-    { rank:7, name:"Cove Data Protection (N-able)", deployment:"Cloud", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"SMB-focused MSPs", easeOfUse:"⭐⭐⭐⭐", description:"Cove (formerly SolarWinds Backup) delivers direct-to-cloud backup with simple deployment. Lightweight agents and centralized management suit MSPs that prioritize ease over complexity.",
-      website:"https://www.n-able.com/cove", partners:"5,000+", customers:"12,000+", integrations:"N-able RMM, ConnectWise, Autotask", compliance:"SOC2, GDPR", whiteLabel:"Yes", freeTrial:"Yes (30-day)" },
-    { rank:8, name:"Datto BCDR", deployment:"Appliance + Cloud", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"High-availability & DR", easeOfUse:"⭐⭐⭐⭐", description:"Datto’s appliance-based BCDR offers instant virtualization and guaranteed recovery SLAs. Purpose-built for the MSP channel, it’s the leader in disaster recovery as a service.",
-      website:"https://www.datto.com", partners:"12,000+", customers:"20,000+", integrations:"Datto RMM, Autotask, ConnectWise", compliance:"SOC2, HIPAA", whiteLabel:"No (co-branded)", freeTrial:"Yes (demo)" },
-    { rank:9, name:"Commvault Cloud", deployment:"Hybrid", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Regulated industries", easeOfUse:"⭐⭐⭐⭐", description:"Commvault delivers enterprise-grade data governance, compliance reporting, and air-gapped protection. Trusted by heavily regulated sectors like healthcare and finance.",
-      website:"https://www.commvault.com", partners:"2,000+", customers:"100,000+", integrations:"ServiceNow, SAP, Oracle", compliance:"FedRAMP, HIPAA, SOC2", whiteLabel:"Limited", freeTrial:"Yes (demo)" },
-    { rank:10, name:"Barracuda Backup", deployment:"Hybrid", multiTenant:"Yes", ransomwareProtection:"Yes", bestFor:"Microsoft-heavy clients", easeOfUse:"⭐⭐⭐⭐", description:"Barracuda excels at protecting Microsoft 365, Exchange, and SharePoint environments. Its hybrid appliances and intuitive interface make it a solid choice for MSPs with Microsoft-centric clients.",
-      website:"https://www.barracuda.com", partners:"6,500+", customers:"200,000+", integrations:"Microsoft 365, Azure, AWS", compliance:"SOC2, HIPAA", whiteLabel:"No", freeTrial:"Yes (30-day)" }
+    { rank:1, name:"Acronis Cyber Protect Cloud", deployment:"Cloud/Hybrid", multiTenant:"Yes", antiPhishing:"Advanced AI", dlp:"Yes", bestFor:"Integrated backup + email security", easeOfUse:"⭐⭐⭐⭐", description:"Acronis delivers unified cybersecurity including email security, anti‑phishing, and data loss prevention alongside backup and disaster recovery. The multi‑tenant console is ideal for MSPs consolidating security stacks in 2026.",
+      website:"https://www.acronis.com", partners:"15,000+", customers:"750,000+", integrations:"Microsoft 365, Google Workspace, ConnectWise", compliance:"SOC2, ISO27001, HIPAA", whiteLabel:"Yes (private cloud)", freeTrial:"Yes (30-day)" },
+    { rank:2, name:"Proofpoint Email Protection", deployment:"Cloud/SaaS", multiTenant:"Yes", antiPhishing:"Advanced AI", dlp:"Yes (advanced)", bestFor:"Enterprise threat protection", easeOfUse:"⭐⭐⭐⭐", description:"Proofpoint offers industry-leading email security with AI‑driven phishing detection, targeted attack protection, and data loss prevention. Its multi‑tenant console is ideal for large MSPs and enterprises.",
+      website:"https://www.proofpoint.com", partners:"8,000+", customers:"12,000+", integrations:"Microsoft 365, Google Workspace, SIEMs", compliance:"SOC2, HIPAA, GDPR", whiteLabel:"Yes (via partners)", freeTrial:"Yes (demo)" },
+    { rank:3, name:"Mimecast Email Security", deployment:"Cloud/SaaS", multiTenant:"Yes", antiPhishing:"Advanced", dlp:"Yes", bestFor:"Comprehensive email continuity & security", easeOfUse:"⭐⭐⭐⭐", description:"Mimecast combines email security, archiving, and continuity in one platform. Its MSP program offers centralized management and flexible billing.",
+      website:"https://www.mimecast.com", partners:"10,000+", customers:"40,000+", integrations:"Microsoft 365, Salesforce, ServiceNow", compliance:"SOC2, ISO27001, FedRAMP", whiteLabel:"Yes", freeTrial:"Yes (30-day)" },
+    { rank:4, name:"Microsoft Defender for Office 365", deployment:"Cloud/SaaS", multiTenant:"Yes", antiPhishing:"Advanced (ATP)", dlp:"Yes", bestFor:"Microsoft 365 customers", easeOfUse:"⭐⭐⭐⭐⭐", description:"Deeply integrated with Microsoft 365, Defender provides threat protection, safe attachments, and anti‑phishing. Best for organizations already in the Microsoft ecosystem.",
+      website:"https://www.microsoft.com", partners:"N/A (built‑in)", customers:"1M+", integrations:"Microsoft 365, Azure Sentinel", compliance:"SOC2, FedRAMP, GDPR", whiteLabel:"No", freeTrial:"Yes (30-day)" },
+    { rank:5, name:"Barracuda Email Security Gateway", deployment:"Hybrid/Cloud", multiTenant:"Yes", antiPhishing:"Advanced", dlp:"Yes (with add‑on)", bestFor:"Hybrid environments", easeOfUse:"⭐⭐⭐⭐", description:"Barracuda offers both gateway and cloud‑based email security with strong anti‑phishing, encryption, and archiving. MSP‑friendly with multi‑tenant management.",
+      website:"https://www.barracuda.com", partners:"6,500+", customers:"200,000+", integrations:"Microsoft 365, Gmail, Barracuda MSP", compliance:"SOC2, HIPAA", whiteLabel:"Yes", freeTrial:"Yes (30-day)" },
+    { rank:6, name:"Hornetsecurity Email Security", deployment:"Cloud", multiTenant:"Yes", antiPhishing:"Advanced", dlp:"Yes", bestFor:"MSPs & SMBs", easeOfUse:"⭐⭐⭐⭐⭐", description:"Hornetsecurity provides a full suite including email security, archiving, and encryption. Its multi‑tenant portal is designed specifically for MSPs, with simple licensing.",
+      website:"https://www.hornetsecurity.com", partners:"5,000+", customers:"50,000+", integrations:"Microsoft 365, ConnectWise, Autotask", compliance:"GDPR, SOC2", whiteLabel:"Yes", freeTrial:"Yes (14-day)" },
+    { rank:7, name:"Avanan (Check Point)", deployment:"API‑based", multiTenant:"Yes", antiPhishing:"AI‑powered", dlp:"Yes", bestFor:"Cloud email (M365, GWS)", easeOfUse:"⭐⭐⭐⭐⭐", description:"Avanan uses API integration to secure Microsoft 365 and Google Workspace with real‑time phishing detection, DLP, and account takeover protection. Easy to deploy and manage.",
+      website:"https://www.avanan.com", partners:"2,000+", customers:"5,000+", integrations:"Microsoft 365, Google Workspace, Slack, Teams", compliance:"SOC2, HIPAA", whiteLabel:"Yes (via partners)", freeTrial:"Yes (30-day)" },
+    { rank:8, name:"IRONSCALES", deployment:"Cloud", multiTenant:"Yes", antiPhishing:"AI + human simulation", dlp:"No", bestFor:"Anti‑phishing & awareness training", easeOfUse:"⭐⭐⭐⭐", description:"IRONSCALES combines AI‑driven phishing detection with automated simulation and awareness training. Great for MSPs offering security awareness as a service.",
+      website:"https://www.ironscales.com", partners:"1,500+", customers:"10,000+", integrations:"Microsoft 365, Google Workspace, SIEMs", compliance:"GDPR, SOC2", whiteLabel:"Yes", freeTrial:"Yes" },
+    { rank:9, name:"Abnormal Security", deployment:"Cloud/API", multiTenant:"Yes", antiPhishing:"AI behavioral", dlp:"Yes", bestFor:"AI‑native protection", easeOfUse:"⭐⭐⭐⭐", description:"Abnormal uses AI to detect identity‑based attacks, vendor email compromise, and advanced phishing. Its API‑first architecture works with Microsoft 365 and Google Workspace.",
+      website:"https://www.abnormalsecurity.com", partners:"800+", customers:"2,500+", integrations:"Microsoft 365, Google Workspace, Slack", compliance:"SOC2, GDPR", whiteLabel:"No", freeTrial:"Yes (demo)" },
+    { rank:10, name:"TitanHQ", deployment:"Cloud", multiTenant:"Yes", antiPhishing:"Advanced", dlp:"Yes", bestFor:"MSPs & SMBs", easeOfUse:"⭐⭐⭐⭐", description:"TitanHQ offers a unified platform for email security, web filtering, and DNS protection. MSP‑focused with strong channel support and multi‑tenant console.",
+      website:"https://www.titanhq.com", partners:"2,500+", customers:"12,000+", integrations:"ConnectWise, Datto, Microsoft 365", compliance:"GDPR, SOC2", whiteLabel:"Yes", freeTrial:"Yes (30-day)" }
   ];
 
   const keywordBadges = {
-    "NinjaOne": ["🏆 MSP backup solutions", "🚀 RMM + backup"],
-    "Acronis Cyber Protect Cloud": ["🛡️ Backup DR solutions", "🏢 Backup for business"],
-    "NAKIVO Backup & Replication": ["💾 Virtualization backup", "⚡ Fast recovery"],
-    "MSP360 Backup": ["💼 Small business backup", "💰 Cost control"],
-    "Druva Data Security Cloud": ["☁️ Cloud backup SMB", "🔒 SaaS-native"],
-    "Veeam Data Platform": ["🏆 Enterprise backup", "🌍 Cross-cloud"],
-    "Cove Data Protection (N-able)": ["💼 Small business backup", "📦 Direct-to-cloud"],
-    "Datto BCDR": ["🛡️ Backup DR solutions", "🏢 High availability"],
-    "Commvault Cloud": ["🏛️ Compliance & governance", "🏆 Enterprise backup"],
-    "Barracuda Backup": ["☁️ Microsoft 365 backup", "🏢 SMB & hybrid"]
+    "Acronis Cyber Protect Cloud": ["🏆 2026 #1 Overall", "🛡️ Integrated Backup + Email", "🧑‍💻 MSP‑Friendly"],
+    "Proofpoint Email Protection": ["🏆 Enterprise Email Security", "📊 Advanced Threat Protection"],
+    "Mimecast Email Security": ["🛡️ Email Continuity", "📧 Archiving & DLP"],
+    "Microsoft Defender for Office 365": ["☁️ Native M365 Security", "🔒 Integrated Protection"],
+    "Barracuda Email Security Gateway": ["🏢 Hybrid Environments", "🔐 Encryption"],
+    "Hornetsecurity Email Security": ["🧑‍💻 MSP‑Friendly", "💼 SMB Focus"],
+    "Avanan (Check Point)": ["🔌 API‑Based", "☁️ Cloud Email Security"],
+    "IRONSCALES": ["🐟 Anti‑Phishing + Training", "🤖 AI Simulation"],
+    "Abnormal Security": ["🤖 AI Behavioral Detection", "🛡️ Account Takeover"],
+    "TitanHQ": ["🔧 Unified Security Platform", "🧑‍💻 MSP Channel"]
   };
 
   const rankingGrid = document.getElementById('rankingGrid');
@@ -261,21 +210,20 @@
           <div class="flex items-center gap-4 p-5 border-b border-gray-100 bg-gray-50/50">
             ${rankBadge}
             <div class="flex-1"><h3 class="text-xl font-bold text-gray-800">${v.name}</h3><p class="text-xs text-gray-500">${v.deployment} · ${v.bestFor}</p></div>
-            <a href="${v.website}" target="_blank" class="text-brand text-sm font-medium hover:underline flex items-center gap-1"><i class="fas fa-external-link-alt"></i> Visit</a>
+            <a href="${v.website}" target="_blank" class="text-blue-600 text-sm font-medium hover:underline flex items-center gap-1"><i class="fas fa-external-link-alt"></i> Visit</a>
           </div>
           <div class="p-5">
             <p class="text-gray-600 text-sm leading-relaxed">${v.description}</p>
             <div class="flex flex-wrap gap-3 mt-3 text-xs text-gray-500">
-              <span><i class="fas fa-handshake text-brand"></i> ${v.partners} partners</span>
-              <span><i class="fas fa-users text-brand"></i> ${v.customers} customers</span>
+              <span><i class="fas fa-handshake text-blue-500"></i> ${v.partners} partners</span>
+              <span><i class="fas fa-users text-blue-500"></i> ${v.customers} customers</span>
               <span><i class="fas fa-star text-yellow-500"></i> ${v.easeOfUse}</span>
             </div>
-            <!-- New: Key capabilities row -->
             <div class="flex flex-wrap gap-2 mt-3 pt-2 border-t border-gray-100">
-              <span class="capability-icon" data-tooltip="RMM/PSA integrations"><i class="fas fa-plug"></i> ${v.integrations || "Various"}</span>
-              <span class="capability-icon" data-tooltip="Compliance certifications"><i class="fas fa-shield-alt"></i> ${v.compliance || "Varies"}</span>
-              <span class="capability-icon" data-tooltip="White-label / branding options"><i class="fas fa-tag"></i> ${v.whiteLabel || "Limited"}</span>
-              <span class="capability-icon" data-tooltip="Free trial availability"><i class="fas fa-flask"></i> ${v.freeTrial || "Contact vendor"}</span>
+              <span class="capability-icon" data-tooltip="Integrations"><i class="fas fa-plug"></i> ${v.integrations || "Various"}</span>
+              <span class="capability-icon" data-tooltip="Compliance"><i class="fas fa-shield-alt"></i> ${v.compliance || "Varies"}</span>
+              <span class="capability-icon" data-tooltip="White‑label / branding"><i class="fas fa-tag"></i> ${v.whiteLabel || "Limited"}</span>
+              <span class="capability-icon" data-tooltip="Free trial"><i class="fas fa-flask"></i> ${v.freeTrial || "Contact vendor"}</span>
             </div>
             <div class="mt-3 flex flex-wrap gap-1">${keywordBadges[v.name].map(b => `<span class="keyword-badge">${b}</span>`).join('')}</div>
           </div>
@@ -285,35 +233,54 @@
 
   const tbody = document.getElementById('comparisonTableBody');
   function updateTable(filteredData) {
-    if (!filteredData.length) { tbody.innerHTML = `<tr><td colspan="8" class="text-center py-8 text-gray-500">⚠️ No matches</td></tr>`; return; }
-    tbody.innerHTML = filteredData.map(s => `<tr class="border-b border-gray-100 hover:bg-gray-50 transition"><td class="px-5 py-3 font-bold">#${s.rank}</td><td class="px-5 py-3 font-semibold text-brand">${s.name}</td><td class="px-5 py-3"><span class="bg-gray-100 px-2 py-1 rounded-full text-xs">${s.deployment}</span></td><td class="px-5 py-3">${s.multiTenant === 'Yes' ? '<i class="fas fa-check-circle text-green-600"></i> Yes' : '<i class="fas fa-times-circle text-red-400"></i> No'}</td><td class="px-5 py-3">${s.ransomwareProtection === 'Yes' ? '<i class="fas fa-shield-virus text-green-600"></i> Immutable' : '<i class="fas fa-exclamation-triangle"></i> Limited'}</td><td class="px-5 py-3 text-sm">${s.bestFor}</td><td class="px-5 py-3">${s.easeOfUse}</td><td class="px-5 py-3"><a href="${s.website}" target="_blank" class="text-brand hover:underline"><i class="fas fa-external-link-alt mr-1"></i> Visit</a></td></tr>`).join('');
+    if (!filteredData.length) { tbody.innerHTML = `|<td colspan="9" class="text-center py-8 text-gray-500">⚠️ No matches</td>`; return; }
+    tbody.innerHTML = filteredData.map(s => `<tr class="border-b border-gray-100 hover:bg-gray-50 transition"><td class="px-5 py-3 font-bold">#${s.rank}</td><td class="px-5 py-3 font-semibold text-blue-700">${s.name}</td><td class="px-5 py-3"><span class="bg-gray-100 px-2 py-1 rounded-full text-xs">${s.deployment}</span></td><td class="px-5 py-3">${s.multiTenant === 'Yes' ? '<i class="fas fa-check-circle text-green-600"></i> Yes' : '<i class="fas fa-times-circle text-red-400"></i> No'}</td><td class="px-5 py-3">${s.antiPhishing}</td><td class="px-5 py-3">${s.dlp === 'Yes' ? '<i class="fas fa-check-circle text-green-600"></i> Yes' : (s.dlp === 'Yes (add‑on)' ? 'Add‑on' : 'No')}</td><td class="px-5 py-3 text-sm">${s.bestFor}</td><td class="px-5 py-3">${s.easeOfUse}</td><td class="px-5 py-3"><a href="${s.website}" target="_blank" class="text-blue-600 hover:underline"><i class="fas fa-external-link-alt mr-1"></i> Visit</a></td></tr>`).join('');
   }
 
   // Filter logic
   const deploymentFiltersDiv = document.getElementById('deploymentFilters');
-  const ransomwareSelect = document.getElementById('ransomwareFilter');
+  const phishingFilter = document.getElementById('phishingFilter');
   const multitenantSelect = document.getElementById('multitenantFilter');
   const resetBtn = document.getElementById('resetFiltersBtn');
   const resultCountSpan = document.getElementById('resultCount');
-  let activeDeployments = [], activeRansomware = 'all', activeMultitenant = 'all';
+  let activeDeployments = [], activePhishing = 'all', activeMultitenant = 'all';
+
   const deploymentTypes = [...new Set(solutionsData.map(s => s.deployment))];
   function renderDeploymentCheckboxes() {
     deploymentFiltersDiv.innerHTML = '';
     deploymentTypes.forEach(type => {
       const label = document.createElement('label');
       label.className = 'inline-flex items-center gap-1.5 bg-gray-100 rounded-full px-3 py-1.5 text-sm cursor-pointer hover:bg-gray-200 transition';
-      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = type; cb.className = 'w-4 h-4 rounded';
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = type; cb.className = 'w-4 h-4 text-blue-600 rounded';
       cb.addEventListener('change', (e) => { if(e.target.checked) activeDeployments.push(type); else activeDeployments = activeDeployments.filter(t => t !== type); updateAll(); });
       label.appendChild(cb); label.appendChild(document.createTextNode(type)); deploymentFiltersDiv.appendChild(label);
     });
   }
-  function filterSolutions() { return solutionsData.filter(s => { if (activeDeployments.length && !activeDeployments.includes(s.deployment)) return false; if (activeRansomware !== 'all') { const has = s.ransomwareProtection === 'Yes'; if (activeRansomware === 'yes' && !has) return false; if (activeRansomware === 'no' && has) return false; } if (activeMultitenant !== 'all') { const isMulti = s.multiTenant === 'Yes'; if (activeMultitenant === 'yes' && !isMulti) return false; if (activeMultitenant === 'no' && isMulti) return false; } return true; }); }
+
+  function filterSolutions() {
+    return solutionsData.filter(s => {
+      if (activeDeployments.length && !activeDeployments.includes(s.deployment)) return false;
+      if (activePhishing !== 'all') {
+        if (activePhishing === 'yes' && !s.antiPhishing.includes('Advanced')) return false;
+        if (activePhishing === 'standard' && s.antiPhishing.includes('Advanced')) return false;
+      }
+      if (activeMultitenant !== 'all') {
+        const isMulti = s.multiTenant === 'Yes';
+        if (activeMultitenant === 'yes' && !isMulti) return false;
+        if (activeMultitenant === 'no' && isMulti) return false;
+      }
+      return true;
+    });
+  }
+
   function updateAll() { const filtered = filterSolutions(); resultCountSpan.innerText = filtered.length; buildRankingCards(filtered); updateTable(filtered); }
-  ransomwareSelect.addEventListener('change', e => { activeRansomware = e.target.value; updateAll(); });
+
+  phishingFilter.addEventListener('change', e => { activePhishing = e.target.value; updateAll(); });
   multitenantSelect.addEventListener('change', e => { activeMultitenant = e.target.value; updateAll(); });
-  resetBtn.addEventListener('click', () => { activeDeployments = []; activeRansomware = 'all'; activeMultitenant = 'all'; ransomwareSelect.value = 'all'; multitenantSelect.value = 'all'; document.querySelectorAll('#deploymentFilters input').forEach(c => c.checked = false); updateAll(); });
+  resetBtn.addEventListener('click', () => { activeDeployments = []; activePhishing = 'all'; activeMultitenant = 'all'; phishingFilter.value = 'all'; multitenantSelect.value = 'all'; document.querySelectorAll('#deploymentFilters input').forEach(c => c.checked = false); updateAll(); });
   renderDeploymentCheckboxes(); updateAll();
 
+  // Lead forms
   document.getElementById('mspLeadForm')?.addEventListener('submit', e => { e.preventDefault(); alert('✅ Thank you! An InfoMSP expert will contact you.'); e.target.reset(); });
   document.getElementById('vendorLeadForm')?.addEventListener('submit', e => { e.preventDefault(); alert('🚀 Your request has been sent. Our partnership team will follow up.'); e.target.reset(); });
 </script>
